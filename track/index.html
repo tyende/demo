@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Follow your Tyende ride</title>
+<meta name="description" content="Live tracking for a Tyende ride.">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#001C63">
+<link rel="icon" href="./favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="./assets/track-DuoTd7Yu.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/src-BYENsDj2.js">
+  <link rel="modulepreload" crossorigin href="./assets/geo-DD8OvwLd.js">
+  <link rel="stylesheet" crossorigin href="./assets/track-BNXc-fX2.css">
+</head>
+<body>
+<div id="map" aria-label="Map showing the driver, pickup and destination"></div>
+<a class="brand" href="https://tyende.github.io/demo/" aria-label="Tyende">
+  <svg aria-hidden="true" width="20" height="20" viewBox="0 0 41 40.5393" fill="none"><path d="M0 0H13.7114L27.2631 20.0836V0L41 0.0062V13.5235L27.4993 20.2938L40.9936 26.9652V40.5329L27.2801 40.5393L27.2567 20.424L13.7177 40.5329H0V27.0345L26.9439 20.3673L0 13.5298V0Z" fill="currentColor"/></svg>
+  tyende
+</a>
+<main class="sheet" id="sheet" aria-live="polite">
+  <div class="handle" aria-hidden="true"></div>
+  <p class="eyebrow" id="eyebrow"></p>
+  <h1 id="headline">Loading your ride…</h1>
+  <p class="sub" id="sub"></p>
+  <div class="progress" id="progress" hidden><span id="bar"></span></div>
+
+  <section class="driver" id="driver" hidden>
+    <div class="avatar" id="avatar" aria-hidden="true"></div>
+    <div class="driver-text">
+      <p class="driver-name" id="dname"></p>
+      <p class="car" id="car"></p>
+    </div>
+    <p class="plate" id="plate"></p>
+  </section>
+
+  <section class="pin" id="pin" hidden>
+    <div>
+      <p class="pin-title">Your trip PIN</p>
+      <p class="pin-sub">Give it to the driver only once you’re in the car.</p>
+    </div>
+    <p class="pin-digits" id="pindigits"></p>
+  </section>
+
+  <ol class="route">
+    <li><span class="dot dot-from" aria-hidden="true"></span><span><small>Pickup</small><b id="from">—</b></span></li>
+    <li><span class="dot dot-to" aria-hidden="true"></span><span><small>Destination</small><b id="to">—</b></span></li>
+  </ol>
+
+  <section class="get" id="get">
+    <div class="get-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 41 40.5393" fill="none"><path d="M0 0H13.7114L27.2631 20.0836V0L41 0.0062V13.5235L27.4993 20.2938L40.9936 26.9652V40.5329L27.2801 40.5393L27.2567 20.424L13.7177 40.5329H0V27.0345L26.9439 20.3673L0 13.5298V0Z" fill="currentColor"/></svg></div>
+    <div class="get-text">
+      <p class="get-title" id="gettitle">Get the Tyende app</p>
+      <p class="get-sub" id="getsub">Track rides, get alerts when your driver is close, and book your own.</p>
+    </div>
+    <a class="get-btn" id="getbtn" href="https://tyende.github.io/demo/">Download</a>
+  </section>
+
+  <p class="safety" id="safety">Check the plate before you get in. In an emergency, call <a id="sos" href="tel:112">112</a>.</p>
+  <p class="foot">Live link from Tyende · stops working 30 minutes after the trip.</p>
+</main>
+</body>
+</html>
